@@ -66,7 +66,6 @@
 
 <div class="wish">
   <div class="merry" id="merry">Merry Christmas</div>
-  <div class="to" id="to">TO: 亲爱的你</div>
   <div class="bless" id="bless">
     <div>圣诞快乐！</div>
     <div>但愿这个冬天，爱与好运同在，</div>
@@ -84,7 +83,6 @@ const canvas=document.getElementById('c');
 const ctx=canvas.getContext('2d');
 const codeEl=document.getElementById('code');
 const merryEl=document.getElementById('merry');
-const toEl=document.getElementById('to');
 const blessEls=[...document.querySelectorAll('#bless div')];
 const musicBtn=document.getElementById('musicBtn');
 const TAU=Math.PI*2;
@@ -435,7 +433,6 @@ function updateEditor(T){
 
 const textTriggers=[
   [T_MERRY,()=>merryEl.classList.add('show')],
-  [T_MERRY+1.0,()=>toEl.classList.add('show')],
   [T_MERRY+1.5,()=>blessEls[0].classList.add('show')],
   [T_MERRY+2.0,()=>blessEls[1].classList.add('show')],
   [T_MERRY+2.5,()=>blessEls[2].classList.add('show')],
